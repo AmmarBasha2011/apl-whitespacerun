@@ -1,20 +1,20 @@
 {
-  "name": "whitespacerun",
-  "package": "whitespacerun",
-  "version": "1.0.0",
-  "title": "مكتبة whitespacerun — مكتبة whitespace للغة APL للغة APL",
-  "description": "مكتبة whitespace للغة APL. كلمات عربية للغة APL تلف حزمة whitespace.",
-  "entry": "whitespacerun_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "whitespacerun"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "whitespacerun"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-whitespacerun"
+ "name": "whitespacerun",
+ "package": "whitespacerun",
+ "version": "1.0.0",
+ "title": "مكتبة whitespacerun للغة APL",
+ "description": "مكتبة whitespace للغة APL. كلمات عربية للغة APL تلف حزمة whitespace.",
+ "entry": "whitespacerun_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "whitespacerun"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "whitespacerun"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-whitespacerun"
 }
